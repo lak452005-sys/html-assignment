@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College Admission 2026</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #ffffff;
+      color: #111111;
+    }
+    header {
+      background-color: #13227a;
+      color: #ffffff;
+      text-align: center;
+      padding: 24px 16px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    main {
+      max-width: 780px;
+      margin: 24px auto;
+      padding: 0 24px;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+    }
+    table {
+      width: 68%;
+      border-collapse: collapse;
+      margin-bottom: 28px;
+      font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+    }
+    caption {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    th, td {
+      border: 1px solid #b8b8b8;
+      padding: 6px 10px;
+      text-align: left;
+    }
+    thead th {
+      background-color: #e9ecf8;
+      text-align: center;
+    }
+    fieldset {
+      width: 68%;
+      border: 1px solid #888888;
+      padding: 12px 16px 18px;
+      margin: 0 0 24px;
+    }
+    legend {
+      font-size: 1rem;
+      padding: 0 4px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    label {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+      border: 1px solid #767676;
+      border-radius: 2px;
+      padding: 4px 6px;
+    }
+    input[type="text"],
+    input[type="email"] {
+      width: 260px;
+    }
+    textarea {
+      width: 100%;
+      max-width: 440px;
+      height: 75px;
+      resize: vertical;
+    }
+    button {
+      font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+      padding: 5px 10px;
+      background-color: #f0f0f0;
+      border: 1px solid #999999;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e4e4e4;
+    }
+    footer {
+      background-color: #13227a;
+      color: #ffffff;
+      text-align: center;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ABC College Admission 2026</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Courses and Fees</h2>
+
+      <table>
+        <caption>Available Courses</caption>
+        <thead>
+          <tr>
+            <th scope="col">Course</th>
+            <th scope="col">Seats</th>
+            <th scope="col">Fees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>₹90,000</td>
+          </tr>
+          <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td>₹45,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-label="Admission Application Form">
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Application Form</legend>
+
+          <div class="field">
+            <label for="student-name">Name:</label>
+            <input type="text" id="student-name" name="name" required minlength="2" placeholder="Enter your full name">
+          </div>
+
+          <div class="field">
+            <label for="student-email">Email:</label>
+            <input type="email" id="student-email" name="email" required placeholder="you@example.com">
+          </div>
+
+          <div class="field">
+            <label for="course-select">Course:</label>
+            <select id="course-select" name="course" required>
+              <option value="B.Tech CSE" selected>B.Tech CSE</option>
+              <option value="BCA">BCA</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="statement">Statement:</label>
+            <textarea id="statement" name="statement" required minlength="10" placeholder="Write a brief statement of purpose..."></textarea>
+          </div>
+
+          <button type="submit">Apply</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 ABC College</p>
+  </footer>
+
+</body>
+</html>
